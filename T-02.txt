@@ -1,0 +1,12 @@
+Card Serial: T-02
+
+User Story:
+As a Super Admin,
+I want to create, update, and deactivate administrator accounts and assign administrators to specific branches,
+So that I can manage branch administrators effectively.
+
+Acceptance Criteria:
+1. Super Admin can create administrator accounts.
+2. Super Admin can update administrator information.
+3. Super Admin can deactivate administrator accounts.
+4. Super Admin can assign administrators to specific branches.
