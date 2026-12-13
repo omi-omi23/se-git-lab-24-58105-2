@@ -1,6 +1,8 @@
-\## T-02
 
-\- Added administrator management feature.
+## T-01
+- Added user account management feature.
+- Added user story and acceptance criteria.
 
-\- Added branch assignment functionality.
-
+## T-02
+- Added administrator management feature.
+- Added branch assignment functionality.
