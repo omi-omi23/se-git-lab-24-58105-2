@@ -1,0 +1,12 @@
+Card Serial: T-01
+
+User Story:
+As a Super Admin,
+I want to create, view, update, and deactivate user accounts,
+So that I can manage employees, administrators, and customers.
+
+Acceptance Criteria:
+1. Super Admin can create user accounts.
+2. Super Admin can view user accounts.
+3. Super Admin can update user information.
+4. Super Admin can deactivate user accounts.
